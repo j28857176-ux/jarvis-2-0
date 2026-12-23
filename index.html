@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>Untitled Project</title><meta name="title" content="Untitled Project"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="./style.css"><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
+  "imports": {}
+}</script></head><body>
+<div class="jarvis">
+
+  <header class="top-bar">
+    <div class="system-status">
+      <span class="status-dot"></span>
+      <span id="systemStatus">SYSTEM ONLINE</span>
+      <small>GROQ AI CONNECTED</small>
+    </div>
+
+    <div class="heading">
+      <h1>J.A.R.V.I.S.</h1>
+      <p>JUST A RATHER VERY INTELLIGENT SYSTEM</p>
+    </div>
+
+    <div class="clock" id="clock">00:00:00</div>
+  </header>
+
+  <main class="dashboard">
+
+    <aside class="panel side-panel">
+      <h3>WORLD DATA</h3>
+      <button class="side-action" data-topic="Technology">◈ TECHNOLOGY</button>
+      <button class="side-action" data-topic="Science">◈ SCIENCE</button>
+      <button class="side-action" data-topic="Sports">◈ SPORTS</button>
+      <button class="side-action" data-topic="Gaming">◈ GAMING</button>
+
+      <h3>AI CORE</h3>
+      <div class="info-line">AI <span>CONNECTED</span></div>
+      <div class="info-line">VOICE <span>READY</span></div>
+      <div class="info-line">VISION <span id="visionStatus">STANDBY</span></div>
+
+      <h3>MEMORY INSIGHTS</h3>
+      <p id="memoryCount">0 SAVED NOTES</p>
+      <button class="side-action" data-panel="memory">OPEN MEMORY</button>
+    </aside>
+
+    <section class="panel center-panel">
+
+      <div class="reactor">
+        <div class="reactor-ring ring-one"></div>
+        <div class="reactor-ring ring-two"></div>
+        <div class="reactor-ring ring-three"></div>
+        <div class="reactor-core">J</div>
+      </div>
+
+      <div class="core-label">ARTIFICIAL INTELLIGENCE CORE</div>
+      <h2 id="status">SYSTEM ONLINE</h2>
+
+      <div class="chat-box" id="chat" aria-live="polite">
+        JARVIS: Good evening. How may I assist?
+      </div>
+
+      <div class="voice-indicator">
+        <span>VOICE RESPONSE</span>
+        <div class="waveform" id="waveform">〰 〰 〰 〰 〰 〰</div>
+      </div>
+
+      <form class="input-area" id="chatForm">
+        <input id="message" type="text" placeholder="Talk to JARVIS..." autocomplete="off">
+        <button type="submit">SEND</button>
+      </form>
+
+      <div class="main-controls">
+        <button id="micButton">🎙 MICROPHONE</button>
+        <button data-panel="vision">📷 VISION</button>
+      </div>
+
+      <div class="quick-strip">
+        <button data-panel="missions">MISSIONS</button>
+        <button data-panel="memory">MEMORY</button>
+        <button data-panel="monitor">SYSTEM</button>
+      </div>
+
+    </section>
+
+    <aside class="panel side-panel">
+      <h3>QUICK COMMANDS</h3>
+      <button class="side-action" data-command="Tell me your capabilities.">◈ HELP</button>
+      <button class="side-action" data-command="Give me a system status report.">◈ SYSTEM REPORT</button>
+      <button class="side-action" data-command="Tell me today's date.">◈ DATE</button>
+      <button class="side-action" data-command="Tell me something interesting.">◈ DISCOVER</button>
+
+      <h3>MISSION CONTROL</h3>
+      <div id="missionPreview">NO ACTIVE MISSIONS</div>
+      <button class="side-action" data-panel="missions">OPEN MISSIONS</button>
+
+      <h3>SYSTEM MONITOR</h3>
+      <div class="info-line">NETWORK <span>READY</span></div>
+      <div class="info-line">AUDIO <span>READY</span></div>
+      <div class="info-line">CAMERA <span id="cameraStatus">OFFLINE</span></div>
+    </aside>
+
+  </main>
+
+  <section class="panel workspace" id="workspace">
+    <div class="workspace-heading">
+      <h2 id="workspaceTitle">JARVIS COMMAND CENTER</h2>
+      <button id="closeWorkspace">CLOSE ×</button>
+    </div>
+
+    <div id="workspaceContent">
+      Select a command from the dashboard.
+    </div>
+  </section>
+
+  <nav class="bottom-nav">
+    <button class="nav-button active" data-panel="home">⌂<span>HOME</span></button>
+    <button class="nav-button" data-panel="vision">◉<span>VISION</span></button>
+    <button class="nav-button" data-panel="missions">◆<span>MISSIONS</span></button>
+    <button class="nav-button" data-panel="memory">▤<span>MEMORY</span></button>
+    <button class="nav-button" data-panel="monitor">⌁<span>SYSTEM</span></button>
+    <button class="nav-button" data-panel="settings">⚙<span>SETTINGS</span></button>
+  </nav>
+
+</div>
+<script src="./script.js" type="module"></script></body></html>
